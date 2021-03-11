@@ -1,0 +1,1 @@
+03-11 Idag har jag lagt upp en bastruktur för mina sidor med inlogg osv. Lite trögt men jag känner att jag har börjat få fart. Har arbetat effektivt under hela lektionen vilket är positivt även om det tar tid att göra det som behövs eftersom jag är lite osäker på hur man gör.
