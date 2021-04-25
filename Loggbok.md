@@ -1,1 +1,1 @@
-03-18 Haft problem med ruby och gems annars har det gått bra att arbeta på projektet. Har fixat problem med bilder och css.
+Loggbok
