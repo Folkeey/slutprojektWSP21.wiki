@@ -1,3 +1,5 @@
+Första lektion Arbetade med att skapa en databas och gjorde ett er diagram
+
 03-04 Idag började jag med inloggningssidan det gick bra men långsamt. Till nästa lektion vill jag vara färdig med den sidan så jag kan forsätta implementera funktioner.
 
 03-11 Idag har jag lagt upp en bastruktur för mina sidor med inlogg osv. Lite trögt men jag känner att jag har börjat få fart. Har arbetat effektivt under hela lektionen vilket är positivt även om det tar tid att göra det som behövs eftersom jag är lite osäker på hur man gör.
