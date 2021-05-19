@@ -8,3 +8,7 @@ Första lektion Arbetade med att skapa en databas och gjorde ett er diagram
 
 
 04-22 idag arbetade jag med att felsöka min kod vilket gick sådär eftersom jag hade missat att mastera koden på hemdatorn. Istället gjorde jag ett nytt ER diagram vilket gick bra eftersom jag förstod vad jag skulle göra och hur det fungerade.
+
+05-19 
+
+Idag har jag arbetat med att säkra mina routes jag har också fixat model.rb vilket var mycket omständigt. 
